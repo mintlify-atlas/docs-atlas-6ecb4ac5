@@ -1,0 +1,116 @@
+{
+  "projectType": "general",
+  "projectName": "IronOS",
+  "projectDescription": "Open source flexible firmware for soldering irons and heating plates with advanced temperature control and power management.",
+  "theme": "aspen",
+  "primaryColor": "#FF6B35",
+  "lightColor": "#FFA07A",
+  "darkColor": "#D35400",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "getting-started",
+              "hardware"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "flashing/overview",
+              "flashing/pinecil-v1",
+              "flashing/pinecil-v2",
+              "flashing/ts100",
+              "flashing/ts80p",
+              "flashing/mhp30"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "guides/menu-system",
+              "guides/settings",
+              "guides/temperature",
+              "guides/power-sources",
+              "guides/hall-sensor",
+              "guides/bluetooth"
+            ]
+          },
+          {
+            "group": "Advanced",
+            "pages": [
+              "advanced/debug-menu",
+              "advanced/debugging-pd",
+              "advanced/custom-logo",
+              "advanced/ws2812b-modding"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "troubleshooting/common-issues",
+              "troubleshooting/hardware-issues",
+              "troubleshooting/power-problems"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Contributing",
+            "pages": [
+              "development/overview",
+              "development/building",
+              "development/translation",
+              "development/porting"
+            ]
+          },
+          {
+            "group": "Architecture",
+            "pages": [
+              "development/firmware-architecture",
+              "development/temperature-control",
+              "development/power-management"
+            ]
+          },
+          {
+            "group": "Reference",
+            "pages": [
+              "reference/changelog",
+              "reference/supported-devices"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "PID temperature control with automatic sleep",
+    "USB-PD and QC power negotiation",
+    "Battery protection with voltage cutoff",
+    "Motion wake and boost mode",
+    "31 language translations",
+    "Custom boot logo support",
+    "Bluetooth control (Pinecil V2)",
+    "Multi-device support (TS100, TS80, Pinecil, MHP30, etc.)"
+  ],
+  "publicApiSurface": [
+    "Power Settings (DC/QC/PD voltage configuration)",
+    "Soldering Settings (temperature, boost mode, motion sensitivity)",
+    "Sleep Mode Settings (timeouts, motion detection)",
+    "UI Settings (language, rotation, units)",
+    "Advanced Settings (calibration, PD modes, Bluetooth)",
+    "Debug Menu (voltage readings, tip resistance, uptime)",
+    "Temperature Control (PID algorithm, tip calibration)",
+    "Power Negotiation (USB-PD EPR, QC, battery management)",
+    "Bluetooth API (Pinecil V2 remote control)",
+    "Build System (Makefile targets for all device models)"
+  ]
+}
